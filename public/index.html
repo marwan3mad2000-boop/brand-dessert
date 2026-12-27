@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تحفة | حلويات وإيس كريم في ٦ أكتوبر</title>
+<meta name="description" content="تحفة: إيس كريم بنعمله كل يوم وحلويات شرقية في ٦ أكتوبر. خمس نكهات، كنافة على الطلب، وتوصيل بارد.">
+<meta name="theme-color" content="#FFA9C6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFA9C6'/%3E%3Ccircle cx='32' cy='34' r='14' fill='%23A9D46B'/%3E%3Cpath d='M32 20c0-6 4-9 9-10' stroke='%23221520' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/BalooBhaijaan2-800-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/hero-sundae.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#menu">روح للمنيو</a>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="#hero" aria-label="تحفة، الرئيسية">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34"><circle cx="20" cy="23" r="12" fill="#A9D46B"/><path d="M20 11c0-5 3-8 8-9" stroke="#221520" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="20" cy="23" r="12" fill="none" stroke="#221520" stroke-width="2.6"/></svg>
+      </span>
+      <span class="brand__txt">تحفة<span class="brand__lat">TOHFA</span></span>
+    </a>
+
+    <nav class="nav" aria-label="تنقل">
+      <a href="#flavours">النكهات</a>
+      <a href="#menu">المنيو</a>
+      <a href="#story">الحكاية</a>
+    </nav>
+
+    <button class="cartbtn" id="cartOpen" aria-controls="drawer" aria-expanded="false">
+      <span>السلة</span>
+      <span class="cartbtn__count" id="cartCount" aria-live="polite">0</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero" aria-label="تحفة">
+    <div class="hero__stage">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="hero__disc" data-disc></span>
+        <span class="hero__ring"></span>
+      </div>
+
+      <div class="hero__art" aria-hidden="true">
+        <img class="hero__product" data-product src="assets/img/hero-sundae.webp" alt="" width="900" height="2148">
+        <img class="piece piece--cone" data-piece="cone" src="assets/img/piece-cone.webp" alt="" width="300" height="685">
+        <img class="piece piece--cherry" data-piece="cherry" src="assets/img/piece-cherry.webp" alt="" width="240" height="443">
+        <img class="piece piece--pist" data-piece="pist" src="assets/img/piece-pistachios.webp" alt="" width="320" height="211">
+        <img class="piece piece--spoon" data-piece="spoon" src="assets/img/piece-spoon.webp" alt="" width="360" height="239">
+        <img class="piece piece--mint" data-piece="mint" src="assets/img/piece-mint.webp" alt="" width="280" height="280">
+        <img class="piece piece--mac" data-piece="mac" src="assets/img/piece-macaron.webp" alt="" width="300" height="265">
+      </div>
+
+      <div class="hero__rail" aria-hidden="true">TOHFA · EST 2026 · 6TH OF OCTOBER</div>
+
+      <div class="hero__copy">
+        <p class="eyebrow" data-copy="eyebrow">إيس كريم وحلويات · ٦ أكتوبر</p>
+        <div class="hero__titlewrap">
+          <h1 class="hero__title">
+            <span class="line"><span data-copy="l1">حلو بطريقة</span></span>
+            <span class="line"><span data-copy="l2">مش طبيعية</span></span>
+          </h1>
+          <div class="hero__ghost" aria-hidden="true"><span>حلو بطريقة</span><span>مش طبيعية</span></div>
+        </div>
+        <p class="hero__sub" data-copy="sub">بنعمل النكهات كل يوم في الفرع، والكنافة بنجهزها على الطلب. تطلب، نجهز، يوصلك بارد.</p>
+        <div class="hero__cta" data-copy="cta">
+          <a class="btn btn--ink" href="#menu">شوف المنيو</a>
+          <a class="btn btn--ghost" href="#flavours">اختار نكهتك</a>
+        </div>
+      </div>
+
+      <div class="hero__hint" aria-hidden="true">
+        <span>انزل تحت</span>
+        <span class="hero__hintline"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="band" aria-hidden="true">
+    <div class="band__track">
+      <span>طازة كل يوم</span><i>✳</i><span>من ٦ أكتوبر</span><i>✳</i><span>توصيل بارد</span><i>✳</i><span>بستاشيو حقيقي</span><i>✳</i>
+      <span>طازة كل يوم</span><i>✳</i><span>من ٦ أكتوبر</span><i>✳</i><span>توصيل بارد</span><i>✳</i><span>بستاشيو حقيقي</span><i>✳</i>
+      <span>طازة كل يوم</span><i>✳</i><span>من ٦ أكتوبر</span><i>✳</i><span>توصيل بارد</span><i>✳</i><span>بستاشيو حقيقي</span><i>✳</i>
+      <span>طازة كل يوم</span><i>✳</i><span>من ٦ أكتوبر</span><i>✳</i><span>توصيل بارد</span><i>✳</i><span>بستاشيو حقيقي</span><i>✳</i>
+    </div>
+  </div>
+
+  <!-- ============ FLAVOURS ============ -->
+  <section class="section flavours" id="flavours">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label">النكهات <span>05</span></p>
+        <h2 class="h2">اختار نكهتك</h2>
+        <p class="sec-sub">خمسة بس. بنعملهم كل يوم في الفرع وبنخلص. اللي بيخلص بنشيله لحد تاني يوم.</p>
+      </header>
+
+      <div class="flav reveal">
+        <div class="flav__list" role="tablist" aria-label="النكهات">
+          <button class="flav__item is-active" role="tab" aria-selected="true" data-flav="pistachio">
+            <span class="flav__num">01</span>
+            <span class="flav__body"><b>بستاشيو</b><em>مكسرات محمصة وملح خفيف</em></span>
+            <span class="flav__price">45 ج</span>
+          </button>
+          <button class="flav__item" role="tab" aria-selected="false" data-flav="rose">
+            <span class="flav__num">02</span>
+            <span class="flav__body"><b>روز</b><em>ورد بلدي وفراولة</em></span>
+            <span class="flav__price">42 ج</span>
+          </button>
+          <button class="flav__item" role="tab" aria-selected="false" data-flav="mango">
+            <span class="flav__num">03</span>
+            <span class="flav__body"><b>مانجو</b><em>مانجو موسمية، حلو طبيعي</em></span>
+            <span class="flav__price">40 ج</span>
+          </button>
+          <button class="flav__item" role="tab" aria-selected="false" data-flav="choco">
+            <span class="flav__num">04</span>
+            <span class="flav__body"><b>شوكولاتة بالبندق</b><em>كاكاو غامق وبندق كامل</em></span>
+            <span class="flav__price">48 ج</span>
+          </button>
+          <button class="flav__item" role="tab" aria-selected="false" data-flav="konafa">
+            <span class="flav__num">05</span>
+            <span class="flav__body"><b>كنافة</b><em>كنافة مكسرة وقشطة</em></span>
+            <span class="flav__price">50 ج</span>
+          </button>
+        </div>
+
+        <div class="flav__stage">
+          <div class="flav__disc" aria-hidden="true"></div>
+          <img class="flav__img is-active" data-flav-img="pistachio" src="assets/img/flavour-pistachio.webp" alt="كوباية إيس كريم بستاشيو" width="560" height="989" loading="lazy">
+          <img class="flav__img" data-flav-img="rose" src="assets/img/flavour-rose.webp" alt="كوباية إيس كريم روز" width="560" height="1057" loading="lazy">
+          <img class="flav__img" data-flav-img="mango" src="assets/img/flavour-mango.webp" alt="كوباية إيس كريم مانجو" width="560" height="1087" loading="lazy">
+          <img class="flav__img" data-flav-img="choco" src="assets/img/flavour-choco.webp" alt="كوباية إيس كريم شوكولاتة بالبندق" width="560" height="1050" loading="lazy">
+          <img class="flav__img" data-flav-img="konafa" src="assets/img/flavour-konafa.webp" alt="كوباية إيس كريم كنافة" width="560" height="1060" loading="lazy">
+          <div class="flav__tag">
+            <span data-flav-name>بستاشيو</span>
+            <b data-flav-price>45 ج</b>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section class="section menu" id="menu">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <p class="label">المنيو <span id="menuCount">00</span></p>
+        <h2 class="h2">المنيو كله</h2>
+        <p class="sec-sub">كل حاجة بنعملها في الفرع. الأسعار بالجنيه، والتوصيل 15 ج على الأوردر تحت 150 ج.</p>
+      </header>
+
+      <div class="chips reveal" id="chips" role="tablist" aria-label="أقسام المنيو"></div>
+      <div class="menu__grid" id="menuGrid"></div>
+      <p class="menu__note reveal">الأوردر أقل من 60 ج مش بنقدر نوصله. تعال الفرع أحسن.</p>
+    </div>
+  </section>
+
+  <!-- ============ STORY ============ -->
+  <section class="story" id="story">
+    <img class="story__deco story__deco--mac" src="assets/img/piece-macaron.webp" alt="" aria-hidden="true" loading="lazy" width="300" height="265">
+    <img class="story__deco story__deco--pist" src="assets/img/piece-pistachios.webp" alt="" aria-hidden="true" loading="lazy" width="320" height="211">
+    <div class="wrap story__in">
+      <div class="story__copy reveal">
+        <p class="label label--light">الحكاية</p>
+        <h2 class="h2 h2--light">بدأنا بمكينة واحدة</h2>
+        <p>تحفة بدأت في ٦ أكتوبر بمكينة إيس كريم واحدة، وحاجة واحدة في الدماغ: إن الحلو المصري يستاهل شكل أحسن وطعم أقرب لبيت جدتك.</p>
+        <p>بنعمل النكهات كل يوم في الفرع، والكنافة بنجهزها على الطلب عشان تطلع سخنة تحت الإيس كريم. مفيش مواد حافظة، ومفيش نكهات من الشهر اللي فات.</p>
+        <p class="story__quote">"الحلو مش لازم يبقى غالي عشان يبقى حلو."</p>
+      </div>
+      <ul class="story__nums reveal">
+        <li><b>05</b><span>نكهات طازة كل يوم</span></li>
+        <li><b>40</b><span>دقيقة متوسط التوصيل</span></li>
+        <li><b>00</b><span>مواد حافظة</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta">
+    <div class="wrap cta__in reveal">
+      <h2 class="h2">جاهز تطلب؟</h2>
+      <p>اختار من المنيو، والسلة هتحسب التوصيل لوحدها.</p>
+      <a class="btn btn--ink" href="#menu">روح للمنيو</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div class="foot__brand">
+      <span class="brand__txt brand__txt--big">تحفة<span class="brand__lat">TOHFA</span></span>
+      <p>إيس كريم وحلويات، ٦ أكتوبر.</p>
+    </div>
+    <div class="foot__col">
+      <h3>الفرع</h3>
+      <p>٦ أكتوبر، الحصري، شارع محمد عيد</p>
+      <p>كل يوم من ١ الظهر لـ ٢ بعد نص الليل</p>
+    </div>
+    <div class="foot__col">
+      <h3>الطلب</h3>
+      <p>من الموقع، توصيل داخل ٦ أكتوبر والشيخ زايد</p>
+      <p>واتساب قريب</p>
+    </div>
+  </div>
+  <div class="wrap foot__end">
+    <span>© 2026 تحفة. كل الحقوق محفوظة.</span>
+    <span>مشروع تجريبي، الأسماء والأسعار من اختراعنا.</span>
+  </div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-label="السلة" aria-hidden="true">
+  <header class="drawer__head">
+    <h2>السلة</h2>
+    <button class="iconbtn" id="cartClose" aria-label="اقفل السلة">✕</button>
+  </header>
+
+  <div class="drawer__body" id="cartBody">
+    <div class="cart-empty" id="cartEmpty">
+      <p>السلة فاضية.</p>
+      <p class="muted">اختار حاجة من المنيو وأنا هستنى.</p>
+      <button class="btn btn--ghost" data-close-cart>شوف المنيو</button>
+    </div>
+
+    <ul class="cart-list" id="cartList"></ul>
+
+    <form class="checkout" id="checkout" novalidate>
+      <div class="totals">
+        <div><span>المجموع</span><b id="tSub">0 ج</b></div>
+        <div><span>التوصيل</span><b id="tDel">15 ج</b></div>
+        <div class="totals__grand"><span>الإجمالي</span><b id="tTotal">0 ج</b></div>
+      </div>
+
+      <label>الاسم
+        <input name="name" type="text" autocomplete="name" required minlength="3" placeholder="اسمك">
+      </label>
+      <label>الموبايل
+        <input name="phone" type="tel" inputmode="numeric" autocomplete="tel" required placeholder="01xxxxxxxxx">
+      </label>
+      <div class="row2">
+        <label>المنطقة
+          <input name="area" type="text" required placeholder="٦ أكتوبر، الحصري">
+        </label>
+        <label>العنوان
+          <input name="address" type="text" required placeholder="الشارع، رقم العمارة، الدور">
+        </label>
+      </div>
+      <label>ملاحظات (اختياري)
+        <input name="note" type="text" placeholder="من غير سكر، جرس زيادة">
+      </label>
+      <p class="form-err" id="formErr" role="alert" hidden></p>
+      <button class="btn btn--ink btn--full" type="submit" id="submitBtn">أكد الأوردر</button>
+    </form>
+
+    <div class="done" id="done" hidden>
+      <div class="done__badge">تم</div>
+      <h3>استلمنا أوردرك</h3>
+      <p class="done__code">رقم الأوردر <b id="orderCode">—</b></p>
+      <ol class="steps" id="steps">
+        <li class="is-on">تم الاستلام</li>
+        <li>في التحضير</li>
+        <li>جاهز</li>
+        <li>في الطريق</li>
+      </ol>
+      <p class="muted" id="doneEta">التوصيل 40 لـ 55 دقيقة.</p>
+      <button class="btn btn--ghost btn--full" data-close-cart>تمام</button>
+    </div>
+  </div>
+</aside>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

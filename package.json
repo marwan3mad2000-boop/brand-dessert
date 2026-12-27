@@ -1,0 +1,21 @@
+{
+  "name": "tohfa-brand-site",
+  "version": "1.0.0",
+  "description": "تحفة — موقع براند حلويات وإيس كريم مع API حقيقي (Express + SQLite)",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^5.3.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
